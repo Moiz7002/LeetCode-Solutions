@@ -76,6 +76,7 @@
 | [0189-rotate-array](https://github.com/Moiz7002/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Moiz7002/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/Moiz7002/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
+| [2235-add-two-integers](https://github.com/Moiz7002/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/Moiz7002/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 ## Counting
 |  |
